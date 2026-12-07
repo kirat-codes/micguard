@@ -8,7 +8,7 @@ MicGuard is a tiny macOS background agent that keeps the default input on the bu
 
 ## The problem
 
-You connect AirPods, Sony, Bose, JBL or any other Bluetooth headphones or speaker to your Mac, and the sound turns muffled, tinny or low quality, like a phone call.
+You connect AirPods, boAt, Noise, Sony, Bose, JBL or any other Bluetooth headphones, earbuds or speaker to your Mac, and the sound turns muffled, tinny or low quality, like a phone call.
 
 This happens because macOS makes the Bluetooth device the **input (microphone)** as well as the output. Using a Bluetooth mic forces the device out of the high-quality A2DP profile into the hands-free (HFP) call profile:
 
@@ -106,6 +106,9 @@ Install MicGuard. macOS has no built-in setting to keep a fixed default input.
 
 **Does it work with Bluetooth speakers?**
 Yes. Any Bluetooth device with a mic (speakers, headphones, earbuds, headsets) has the same problem and the same fix.
+
+**Does it work with boAt and Noise speakers and earbuds?**
+Yes. boAt Stone and Airdopes, Noise Buds and other boAt and Noise devices have a built-in mic, so macOS switches them to call quality on a Mac. MicGuard keeps them on high-quality audio. It works with any brand.
 
 **Does it change my output device?**
 No. MicGuard only changes the default input.
