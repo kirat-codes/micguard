@@ -119,6 +119,9 @@ It runs, but has nothing to switch to, so it does nothing.
 **Does it work with USB and wired headsets?**
 Yes. MicGuard keeps the default input on the built-in mic whenever macOS switches to another device, whether it connects over Bluetooth, USB or a 3.5 mm jack.
 
+**How do I uninstall it?**
+Run `./uninstall.sh` from the repo folder. It removes the background agent and leaves your audio settings as they are.
+
 **Will it drain the battery?**
 No. It sleeps until macOS reports an audio device change and uses no CPU while idle.
 
