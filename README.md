@@ -116,6 +116,9 @@ No. MicGuard only changes the default input.
 **Does it work on a Mac without a built-in mic (Mac mini, Mac Studio, Mac Pro)?**
 It runs, but has nothing to switch to, so it does nothing.
 
+**Does it work with USB and wired headsets?**
+Yes. MicGuard keeps the default input on the built-in mic whenever macOS switches to another device, whether it connects over Bluetooth, USB or a 3.5 mm jack.
+
 **Will it drain the battery?**
 No. It sleeps until macOS reports an audio device change and uses no CPU while idle.
 
